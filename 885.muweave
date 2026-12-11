@@ -1,0 +1,7 @@
+µ! --title "Gleichförmige Kreisbewegung"
+µ! --language de-CH
+µ! --config learning_path.base_url=https://georg184.github.io/items/
+µ! --config ~solutions
+µ! pyhtml --presentation=learning_path
+
+µblock.learning_path(item=885, html="inline", numbered=False)
